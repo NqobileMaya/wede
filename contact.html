@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="Mowalola twitter, Mowalola instagram, Mowalola enquiry, London fashion week 2026, Mowalola Ogunlesi, Mowalola address">
+  <title>Contact Us | Mowalola</title>
+<meta name="description" content="Get in touch with Mowalola. Find our location, email, social media, and send us a message. We're here to help.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+  <a href="index.html">
+  <img src="images/AA127A8D-2633-4A42-97F3-FC9E14C7A705_1_201_a.jpeg" alt="Mowalola Logo" class="logo">
+</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="product.html">Products</a>
+      <a href="about.html">About</a>
+      <a href="enquiry.html">Enquiry</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <H2>Letters to Mowa!</H2>
+      <form action="#" method="post" class="contact-form">
+  <label for="name">Name</label>
+  <input type="text" id="name" name="name" required>
+
+  <label for="email">Email</label>
+  <input type="email" id="email" name="email" required>
+
+  <label for="subject">Subject</label>
+  <input type="text" id="subject" name="subject" required>
+
+  <label for="message">Message</label>
+  <textarea id="message" name="message" rows="5" required></textarea>
+
+  <button type="submit">Send Message</button>
+</form>
+
+<style>
+.contact-form {
+  max-width: 500px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.contact-form input,
+.contact-form textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+}
+.contact-form button {
+  padding: 12px;
+  background: #333;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.contact-form button:hover {
+  background: #555;
+}
+</style>
+      <h2>Connect with us</h2>
+      <p><strong>Instagram</strong> @mowalola</p>
+      <p><strong>TikTok</strong> @mowalola</p>
+      <p><strong>Twitter</strong> @mowalola.hq</p>
+      <p><strong>Email:</strong> info@mowalola.com</p>
+      <p><strong>Location:</strong> London, UK</p>
+      <p>For collaboration enquiries, use the Enquiry form.</p>
+      <h2>Find Us Here</h2>
+<div id="map" style="height: 450px; width: 100%; border-radius: 12px; margin-top: 20px;"></div>
+
+<script src='https://api.mapbox.com/mapbox-gl-js/v3.0.1/mapbox-gl.js'></script>
+<link href='https://api.mapbox.com/mapbox-gl-js/v3.0.1/mapbox-gl.css' rel='stylesheet' />
+
+<script>
+  mapboxgl.accessToken = 'pk.eyJ1IjoibWlua2JieSIsImEiOiJjbXFrd2Z0MjUwdnY2MnJxeDM2bnh6dGk2In0.U0LHimdaqMiaUObflDV6QA';
+  
+  const map = new mapboxgl.Map({
+    container: 'map',
+    style: 'mapbox://styles/mapbox/streets-v12',
+    center: [28.0473, -26.2041],
+    zoom: 14
+  });
+
+  map.addControl(new mapboxgl.NavigationControl());
+  new mapboxgl.Marker({ color: '#8B0000' })
+    .setLngLat([28.0473, -26.2041])
+    .setPopup(new mapboxgl.Popup().setHTML('<strong>Our Store</strong><br>Johannesburg, SA'))
+    .addTo(map);
+</script>
+      </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Mowalola Project </p>
+  </footer>
+<script src="script.js"></script>
+</body>
+</html>
